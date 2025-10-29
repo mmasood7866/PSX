@@ -1,0 +1,30 @@
+# PHP
+vendor/
+composer.phar
+composer.lock
+*.log
+*.cache
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Replit
+.replit
+.upm/
+.config/
+
+# Temporary files
+/tmp/
+*.tmp
